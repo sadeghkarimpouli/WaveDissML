@@ -3,9 +3,9 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "seislm-dissimilarity"
+name = "WaveDissML"
 version = "0.1.0"
-description = "SeisLM-feature dissimilarity of earthquake waveforms at a single station"
+description = "Waveform dissimilarity from seismic foundation-model features"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["numpy", "scipy", "pandas>=2.0", "matplotlib>=3.6", "scikit-learn"]

@@ -16,11 +16,8 @@ seismic foundation model (SeisLM).
    per event.
 3. Every feature dimension is scaled (min-max by default). The baseline
    **F**<sub>b</sub> is the mean feature vector of the first `BASELINE_N` events.
-4. The dissimilarity of event *i* is the Euclidean distance to the baseline,
-
-   *D*<sub>i</sub> = sqrt( Σ<sub>j</sub> ( *F*<sub>b,j</sub> − *F*<sub>i,j</sub> )² ),
-
-   which is then smoothed with a moving average over a fixed number of events and
+4. The dissimilarity of event *i* is the Euclidean distance to the baseline, which
+   is then smoothed with a moving average over a fixed number of events and
    plotted against time.
 
 **Note:** dissimilarity trends depend on several analysis choices, such as the
