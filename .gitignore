@@ -8,8 +8,6 @@ __pycache__/
 venv/
 
 # Large inputs that do not belong in git
-data/waveforms/**/*.npy
-data/waveforms/**/*.npz
 *.ckpt
 *.safetensors
 
