@@ -43,11 +43,6 @@ The workflow has three steps, each in its own notebook:
 | 2. Extract SeisLM features, plot an example | [`02_extract_seislm_features.ipynb`](notebooks/02_extract_seislm_features.ipynb) | waveforms + pretrained SeisLM | `data/features/` |
 | 3. Compute dissimilarity, plot it against time | [`03_dissimilarity.ipynb`](notebooks/03_dissimilarity.ipynb) | `data/features/` | `results/*.csv`, `figures/*.png` |
 
-![Example waveform](figures/example_waveform_single_component.png)
-
-*Vertical component of one event at SRT (the file in `data/example/`), as stored on
-disk, before detrending, mean removal and high-pass filtering.*
-
 
 ## Repository layout
 
