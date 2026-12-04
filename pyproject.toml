@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seislm-dissimilarity"
+version = "0.1.0"
+description = "SeisLM-feature dissimilarity of earthquake waveforms at a single station"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas>=2.0", "matplotlib>=3.6", "scikit-learn"]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["seislm_dissimilarity"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

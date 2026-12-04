@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas>=2.0
+matplotlib>=3.6
+scikit-learn
+jupyterlab
+
+# Needed only for step 2 (feature extraction), see README "Installation":
+#   torch   -> https://pytorch.org/get-started/locally/
+#   seisLM  -> pip install "https://huggingface.co/ltlltl2006/seislm-large/resolve/3ad2a723faeded0ca45b555c9c0ea8823affcc4f/seislm-0.2.0-py3-none-any.whl"
