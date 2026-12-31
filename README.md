@@ -202,13 +202,13 @@ If you use this code or the dissimilarity measure, please cite the following
 papers (currently under review; the entries will be updated on publication):
 
 - Karimpouli, S., Martínez-Garzón, P., Tilmann, F., Núñez-Jara, S., Dresen, G., &
-  Bohnhoff, M. (2026). Decoding Seismic Damage Evolution of Fault Environments
-  using Foundation Models, *Journal of Geophysical Research: Solid Earth*, *Under review*.
+  Bohnhoff, M. (2027). Decoding Seismic Damage Evolution of Fault Environments
+  using Foundation Models, *Journal of Geophysical Research: Solid Earth*, 132, e2026JB034486. DOI: <https://doi.org/10.1029/2026JB034486>.
 - Karimpouli, S., Martínez-Garzón, P., Acarel, D., Ben-Zion, Y., Peng, Z., Dresen, G.,
-  Dokmanić, I., & Bohnhoff, M. (2026). Foundation Model Features Quantify Fault
+  Dokmanić, I., & Bohnhoff, M. (2027). Foundation Model Features Quantify Fault
   Damage and Healing from Repeating Earthquakes, *Communications Earth & Environment*, *Under review*.
 - Karimpouli, S., Ben-Zion, Y., Núñez-Jara, S., Ju, F., Zhang, X., Meng, H., &
-  Martínez-Garzón, P. (2026). Pre-, co- and post-mainshock changes of coda waves 
+  Martínez-Garzón, P. (2027). Pre-, co- and post-mainshock changes of coda waves 
   in the crust: Decoding with machine learning, *Earth and Planetary Science Letters*,  *Under review*.
   Preprint at: DOI: <https://doi.org/10.22541/essoar.15008795/v1>
 
